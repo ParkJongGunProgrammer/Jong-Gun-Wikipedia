@@ -1,0 +1,172 @@
+body {
+   font-size: 40px;
+   text-align: center;
+   margin: 0%;
+   position: relative;
+   overflow-x: hidden;
+   color: aliceblue;
+}body::before {
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   content: "";
+   position: fixed;
+   background: url("https://wallpapers.com/images/hd/enchanted-forest-with-red-trees-wwi6ixrysbfyiof8.jpg") no-repeat center center;
+   background-size: cover;
+   filter: blur(3px);
+   z-index: -1;
+}
+ header {
+    overflow-x: hidden;
+    width: 1500px;
+    height: 500px;
+    background-size:cover;
+    background-position: fill;
+    background-repeat: no-repeat;
+    padding: #000000;
+    background-image:url("https://wallpapers.com/images/hd/red-forest-white-birch-tree-5ry42yxkw7eklp0g.jpg");
+    
+    
+    
+} 
+h1{
+ text-transform: uppercase;
+ color: aliceblue;
+ letter-spacing: 10px;
+ text-shadow: 0 0 10px rgb(49, 49, 49),
+     0 0 20px white,
+     0 0 40px gray,
+     0 0 80px rgb(219, 219, 219);
+
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    transform: translateX(-50%) translateY(100px);
+    animation: riseUp 1.2s ease-out forwards;
+    opacity: 0;
+} 
+@keyframes riseUp{
+    0% {
+        transform: translateX(-50%) translateY(100px);
+        opacity: 0;
+    }
+    100% {
+        transform:translateX(-50%) translateY(0);
+        opacity:1
+    }
+}
+
+.menu a {
+    color: antiquewhite;
+    text-decoration: none;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.menu img{
+    font-style: oblique;
+     width: 700px;
+     height: 600px;
+     object-fit: contain;
+     margin-bottom: 5px;
+     border: 2px white;
+     transition: 0.3s;
+     justify-content: center;
+     position: absolute;
+     left: 75%;
+     
+     
+}
+
+.menu a:hover img {
+    transform: scale(1.15);
+    border-color: rgb(0, 0, 0);
+
+} 
+.jong img {
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+    margin-bottom: 5px;
+    transition:0.3s;
+    display:flex;
+    justify-content: center;
+    margin: 70px;
+}
+.jong:hover {
+    transform: scale(1.2);
+}
+.goo img{
+    width: 800px;
+    height: 500px;
+    object-fit: cover;
+    display: flex;
+    justify-content:center;
+    margin-bottom: 100px;
+    margin: 50px;
+}
+.goo {
+    justify-content: center;
+
+}
+.jong {
+    margin: 20px;
+    display:grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 16rem;
+    justify-content: space-between;
+    animation: animate 10s linear infinite;
+    gap: 60px;
+}
+@keyframes animate {
+    to {
+        transform:translateX(calc(-6 * 16rem));
+    }
+}
+.container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    font-size: 30px;
+    text-align: center;
+}
+ .yamazaki img{
+    width: 800px;
+    height: 500px;
+    display:flex;
+    object-fit: fill;
+    margin: 30px;
+    right: 300px;
+ }
+ .box {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    font-size: 30px;
+    text-align: center;
+ }
+ .yamazaki {
+    justify-content: center;
+ }
+ .last {
+    height: 500px;
+    width: 1500px;
+    background-position: center;
+    background-image:url("https://wallpapers.com/images/hd/red-velvet-background-mx1s1a3cbqi8lgbf.jpg");
+}
+p {
+    text-shadow: 0 0 20px white,
+                 0 0 40px rgb(70, 70, 70),
+                 0 0 80px gray;
+    overflow-x: hidden;
+    margin: 20px;
+    color: aliceblue;
+    text-transform: uppercase;
+    font-size: 20px;
+    text-align: center;
+}
